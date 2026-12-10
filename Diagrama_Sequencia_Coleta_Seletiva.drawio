@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net" modified="2026-12-08T19:30:00.000Z" agent="Mozilla/5.0" version="23.5.5" etag="tde02-seq" type="device">
+  <diagram name="Sequencia Coleta Seletiva" id="seq-coleta">
+    <mxGraphModel dx="1422" dy="799" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Atores / Objetos -->
+        <mxCell id="a1" value="Solicitante" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="Coordenação" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="30" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="Coletor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="30" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="Solicitação" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="530" y="30" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="Agendamento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="690" y="30" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" value="Coleta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="850" y="30" width="90" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Bases das linhas de vida (pontos finais invisíveis) -->
+        <mxCell id="f1" value="" style="endArrow=none;html=1;" vertex="1" parent="1">
+          <mxGeometry x="99" y="720" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="" style="endArrow=none;html=1;" vertex="1" parent="1">
+          <mxGeometry x="269" y="720" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" value="" style="endArrow=none;html=1;" vertex="1" parent="1">
+          <mxGeometry x="429" y="720" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" value="" style="endArrow=none;html=1;" vertex="1" parent="1">
+          <mxGeometry x="584" y="720" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" value="" style="endArrow=none;html=1;" vertex="1" parent="1">
+          <mxGeometry x="744" y="720" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" value="" style="endArrow=none;html=1;" vertex="1" parent="1">
+          <mxGeometry x="894" y="720" width="2" height="2" as="geometry" />
+        </mxCell>
+
+        <!-- Linhas de vida verticais (lifelines) -->
+        <mxCell id="l1" value="" style="endArrow=none;dashed=1;strokeColor=#999999;" edge="1" source="a1" target="f1" parent="1" />
+        <mxCell id="l2" value="" style="endArrow=none;dashed=1;strokeColor=#999999;" edge="1" source="a2" target="f2" parent="1" />
+        <mxCell id="l3" value="" style="endArrow=none;dashed=1;strokeColor=#999999;" edge="1" source="a3" target="f3" parent="1" />
+        <mxCell id="l4" value="" style="endArrow=none;dashed=1;strokeColor=#999999;" edge="1" source="a4" target="f4" parent="1" />
+        <mxCell id="l5" value="" style="endArrow=none;dashed=1;strokeColor=#999999;" edge="1" source="a5" target="f5" parent="1" />
+        <mxCell id="l6" value="" style="endArrow=none;dashed=1;strokeColor=#999999;" edge="1" source="a6" target="f6" parent="1" />
+
+        <!-- Mensagens -->
+        <mxCell id="m1" value="1. Endereço, data e materiais (R1)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a1" target="a4" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="110" as="sourcePoint" />
+            <mxPoint x="580" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="2. Encaminhar para análise (R4)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a4" target="a2" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="140" as="sourcePoint" />
+            <mxPoint x="270" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="3. Aprovar e agendar (R5, R10)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a2" target="a5" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="170" as="sourcePoint" />
+            <mxPoint x="740" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="4. Criar coleta atribuída (R13)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a5" target="a6" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="200" as="sourcePoint" />
+            <mxPoint x="890" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" value="5. Consultar coletas atribuídas" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a3" target="a6" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="230" as="sourcePoint" />
+            <mxPoint x="890" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" value="6. Registrar início do deslocamento (R13)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a3" target="a6" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="260" as="sourcePoint" />
+            <mxPoint x="890" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" value="7. Deslocar até o local" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a6" target="a3" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="290" as="sourcePoint" />
+            <mxPoint x="430" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Ramificacao: solicitante ausente -->
+        <mxCell id="m8" value="8. Registrar tentativa sem sucesso (R14)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a3" target="a6" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="330" as="sourcePoint" />
+            <mxPoint x="890" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m9" value="9. Notificar falha por ausencia (R7)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a6" target="a2" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="360" as="sourcePoint" />
+            <mxPoint x="270" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m10" value="10. Agendar unica segunda tentativa (R11)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a2" target="a6" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="390" as="sourcePoint" />
+            <mxPoint x="890" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m11" value="11. Registrar realizacao da coleta (R8, R15)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a3" target="a6" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="420" as="sourcePoint" />
+            <mxPoint x="890" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m12" value="12. Atualizar historico (R12)" style="endArrow=classic;html=1;fontSize=10;strokeColor=#333333;" edge="1" source="a2" target="a2" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="450" as="sourcePoint" />
+            <mxPoint x="330" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Notas de condicao / decisao -->
+        <mxCell id="n1" value="alt: solicitacao aprovada" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="390" y="150" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="else: rejeitada (fora de area ou material nao aceito)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="390" y="165" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="alt: solicitante presente" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="590" y="310" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="else: solicitante ausente (so uma segunda tentativa)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="590" y="325" width="260" height="20" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
